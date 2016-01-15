@@ -1,8 +1,8 @@
 Welcome to the ionic-audio-streaming wiki!
 
-Currently our README provides some basic information about the project.
+Currently our [README](https://github.com/24hourkirtan/ionic-audio-streaming/blob/master/README.md) provides some basic information about the project.
 
-Here are some interesting links that might be helpful for developing the audio streaming app.
+Here are some additional links that might be inspiring or otherwise helpful.
 
 ##Other Ionic Music Projects on GitHub
 * [Ionic2 Music](https://github.com/EliotAndres/Ionic2-Music): A music app made with Ionic 2.
