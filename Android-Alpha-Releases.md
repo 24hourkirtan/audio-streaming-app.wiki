@@ -12,5 +12,5 @@ Android protects users from inadvertent download and install of apps from locati
 ###Downloads
 From a browser on your device click the desired Alpha release below. The install process will begin automatically.
 
-[24HourKirtan 0.0.1-alpha](http://)
+[24HourKirtan alpha 0.8.0](http://)
 
