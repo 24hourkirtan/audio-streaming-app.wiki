@@ -5,3 +5,5 @@ Details the build release process for Android.
 
 ##releases-playstore.md
 Details the processes used to push an APK tot he Play Store including beta releases.
+
+[docs](https://github.com/24hourkirtan/ionic-audio-streaming/tree/master/hooks)
