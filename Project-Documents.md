@@ -1,0 +1,7 @@
+Development documents related to the project are inside the doc directory of the ionic-audio-streaming repository.  These documents provide insight to processes that can assist with the development and deployment of an Ionic app
+
+##releases-android.md
+Details the build release process for Android.
+
+##releases-playstore.md
+Details the processes used to push an APK tot he Play Store including beta releases.
