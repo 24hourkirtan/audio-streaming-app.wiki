@@ -1,6 +1,6 @@
 Development documents related to the project are inside the 
 [docs](https://github.com/24hourkirtan/ionic-audio-streaming/tree/master/docs) 
-directory of the ionic-audio-streaming repository.  These documents provide insight to processes that can assist with the development and deployment of an Ionic app
+directory of the ionic-audio-streaming repository.  These documents provide insight to processes that can assist with the development and deployment of an Ionic app.
 
 #### [releases-android.md](https://github.com/24hourkirtan/ionic-audio-streaming/tree/master/docs/releases-android.md)
 Details the build release process for Android.
