@@ -1,4 +1,4 @@
-Here are 4 screenshots. You can also try the [click-dummy](https://mockingbot.com/app/661ae9f6b43f83ad675b8c27c505646ddbc894d4).
+Here are 4 early screenshots. You can also try interactive wireframe or [click-dummy](https://mockingbot.com/app/661ae9f6b43f83ad675b8c27c505646ddbc894d4). The app's navigation works similar to Spotify, although the labels that refer to album, artist, year and title might be slightly adjusted for the Kirtan music scene.
 ## Home
 ![Home](http://24hourkirtan.fm/wp-content/uploads/2016/03/Screen-Shot-2016-03-01-at-15.40.22.png)
 ## Left (Off Canvas) Menu
