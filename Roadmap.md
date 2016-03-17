@@ -12,7 +12,7 @@ Supports custom streaming mode.
 
 The app will also allow listeners to stream their own selection of songs by browsing songs, albums or artists and either directly playing or adding them to a custom playlist. Listening to those tracks offline might be implemented in later versions.
 
-* Off-canvas navigation as indicated in the [wireframes](https://github.com/24hourkirtan/audio-streaming-app/wiki/Wireframes), starting with Browse and Radio. Radio links to the default streaming mode first implemented for the first alpha versions. Browse links to a folder structur provided by the MP3 ID3 tag indexer via our audio streaming APIs.
+* Off-canvas navigation as indicated in the [wireframes](https://github.com/24hourkirtan/audio-streaming-app/wiki/Wireframes), starting with Browse and Radio. The _Radio_ menu item links to the default streaming mode first implemented for the first alpha versions. The _Browse_ menu item links to a folder structure provided by the MP3 ID3 tag indexer and the underlying database based on our audio streaming APIs.
 * The Browse screen can initially have the following top level categories: albums (events/locations), artists (kirtaniyas) and year. From there you can get to the second level which is either text or text/images based depending on how many levels there are in each respective category or sub-category.
 
 The wireframes do not always have to be taken "literally". If there's an easier way of implementing the basic idea described here, you're welcome to keep it as simple as possible and leave more complex stuff for later beta or final versions.
