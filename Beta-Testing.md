@@ -1,6 +1,6 @@
-Testing for the app is done through both the AppS tore (IOS) and the PlayStore (Android).
+Testing for the app is done through both the AppStore (iOS) and the PlayStore (Android).
 
-### IOS
+### iOS
 To become a tester you should send an email to info@24hourkirtan.fm. The administrator will add your email address to the App Store's TestFlight program at which point you will receive an email invite to access the app.  Follow the email instructions to install the TestFlight app which will in turn install the the Kirtan Radio app.
 
 ### Android
